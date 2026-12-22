@@ -39,7 +39,8 @@ class Settings(HashableBaseSettings):
 
 @functools.lru_cache(maxsize=1, typed=False)
 def get_settings() -> Settings:
-    resulting_args: argparse.Namespace = parse_args(sys.argv[1:])
+    # The app may be started by another command (e.g., uvicorn), with its own arguments
+    resulting_args: argparse.Namespace = parse_args(sys.argv[1:], strict=False)
 
     # Map the log-level:
     # 0 -> WARNING (default); 1 -> INFO; 2 -> DEBUG)
