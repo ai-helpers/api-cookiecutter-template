@@ -190,7 +190,6 @@ Implementation of these tests in GitHub Actions is straightforward. You can see 
     │   ├── pyproject.toml   
     │   ├── README.md    
     ├── .gitignore  
-    ├── .python-version            
     ├── CONTRIBUTING.md            
     ├── cookiecutter.json            
     ├── README.md            

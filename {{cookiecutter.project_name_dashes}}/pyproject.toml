@@ -9,13 +9,14 @@ packages = [
     ]
 
 [tool.poetry.dependencies]
-python = "^3.12"
+python = "^{{cookiecutter.python_version}}"
 cachetools = "^5.3.3"
-fastapi = "^0.111.0"
+fastapi = "^0.112.0"
 pandas = "^2.2.2"
 pydantic-settings = "^2.2.1"
-setuptools = "^70.0.0"
+setuptools = "^84.1.0"
 uvicorn = "^0.29.0"
+types-cachetools = "^5.3.0.7"
 
 [tool.poetry.group.dev.dependencies]
 pre-commit = "^3.7.0"
