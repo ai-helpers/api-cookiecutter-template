@@ -9,7 +9,7 @@ packages = [
     ]
 
 [tool.poetry.dependencies]
-python = "^{{cookiecutter.python_version}}"
+python = "^3.10"
 cachetools = "^5.3.3"
 fastapi = "^0.112.0"
 pandas = "^2.2.2"
