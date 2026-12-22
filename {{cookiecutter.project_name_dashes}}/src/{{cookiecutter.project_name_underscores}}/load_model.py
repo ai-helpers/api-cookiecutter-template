@@ -24,7 +24,7 @@ def load_model(settings: Settings):
     model_filepath = pathlib.Path(ai_model_external_url)
     model = None
     if not model_filepath.exists():
-        err_msg = "[API::load_model] The model file " "({model_filepath}) cannot be found"
+        err_msg = f"[API::load_model] The model file ({model_filepath}) cannot be found"
         raise APIModelNotFoundError(err_msg)
 
     with open(model_filepath, "rb") as f:
@@ -34,7 +34,7 @@ def load_model(settings: Settings):
     if not model:
         err_msg = (
             "[API::load_model] The model file "
-            "({model_filepath}) cannot be loaded back into memory"
+            f"({model_filepath}) cannot be loaded back into memory"
         )
         raise APIModelNotLoadableError(err_msg)
 
