@@ -1,13 +1,13 @@
 import fastapi
 
 from {{cookiecutter.project_name_underscores}} import __version__
-from {{cookiecutter.project_name_underscores}}.endpoints import (root, health, info, test, predict)
+from {{cookiecutter.project_name_underscores}}.endpoints import root, health, info, test, predict
 
 #
 app = fastapi.FastAPI(
-   title="API",
-   description="{{cookiecutter.description}}",
-   version=__version__,
+    title="API",
+    description="{{cookiecutter.description}}",
+    version=__version__,
 )
 
 # Register the endpoints. See the endpoints/ directory
