@@ -9,9 +9,9 @@ packages = [
     ]
 
 [tool.poetry.dependencies]
-python = "^3.10"
+python = "^3.12"
 cachetools = "^5.3.3"
-fastapi = "^0.112.0"
+fastapi = "^0.168.4"
 pandas = "^2.2.2"
 pydantic-settings = "^2.2.1"
 setuptools = "^84.1.0"
@@ -20,7 +20,7 @@ types-cachetools = "^5.3.0.7"
 
 [tool.poetry.group.dev.dependencies]
 pre-commit = "^3.7.0"
-pytest = "^8.1.1"
+pytest = "^9.0.3"
 pytest-cookies = "^0.7.0"
 pytest-shell-utilities = "^1.9.0"
 
@@ -33,7 +33,7 @@ bandit = "^1.7.8"
 coverage = "^7.4.3"
 moto = "^5.0.3"
 mypy = "^1.9.0"
-pytest = "^8.1.1"
+pytest = "^9.0.3"
 pytest-cov = "^4.1.0"
 pytest-xdist = "^3.5.0"
 ruff = "^0.3.3"
@@ -46,9 +46,9 @@ nbformat = "^5.10.2"
 twine = "^5.0.0"
 
 [tool.poetry.group.documenters.dependencies]
-myst-parser = "^2.0.0"
-sphinx = "^7.2.6"
-sphinx-rtd-theme = "^2.0.0"
+myst-parser = ">=4.0"
+sphinx = ">=8.2"
+sphinx-rtd-theme = "^3.1.0"
 
 [build-system]
 requires = ["poetry-core"]
@@ -90,7 +90,7 @@ pythonpath = ["{{cookiecutter.project_name_underscores}}"]
 fix = true
 indent-width = 4
 line-length = 100
-target-version = "py310"
+target-version = "py312"
 exclude = ["notebooks/"]
 
 [tool.ruff.format]
